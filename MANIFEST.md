@@ -8,6 +8,7 @@ Included:
 - `README.md`: setup, data URLs, and run commands
 - `DATA_AVAILABILITY.md`: public source URLs and exclusion policy
 - `REPRODUCIBILITY.md`: deterministic settings and validation notes
+- `docs/expected_results.md`: expected metric-level results from the archived rerun
 - `requirements.txt`: pinned Python dependencies
 - `.gitignore`: excludes generated data and caches
 
@@ -19,4 +20,3 @@ Excluded:
 - manuscript `.docx` files
 - local virtual environments
 - Python bytecode
-
