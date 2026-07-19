@@ -1,0 +1,24 @@
+{
+  "place_name": "Guangzhou, Guangdong, China",
+  "year": 2020,
+  "grid_size_m": 4000,
+  "half_height_deg": 0.15,
+  "half_width_deg": 0.18,
+  "max_candidates": 80,
+  "n_facilities": 12,
+  "service_distance_km": 5.0,
+  "nsga_population": 80,
+  "nsga_generations": 60,
+  "guided_fraction": 0.4,
+  "random_seed": 42,
+  "gat_hidden": 32,
+  "gat_output": 16,
+  "gat_epochs": 180,
+  "gat_lr": 0.01,
+  "population_api_dataset": "wpgppop",
+  "population_api_base": "https://api.worldpop.org/v1",
+  "overpass_urls": [
+    "https://overpass.kumi.systems/api/interpreter",
+    "https://overpass-api.de/api/interpreter"
+  ]
+}

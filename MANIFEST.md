@@ -1,0 +1,22 @@
+# Upload Manifest
+
+Included:
+
+- `src/run_public_rerun.py`: full public-data rerun computation
+- `src/redraw_public_rerun_figures.py`: paper-facing figure redraw script
+- `src/make_fig1_schematic.py`: workflow schematic script
+- `README.md`: setup, data URLs, and run commands
+- `DATA_AVAILABILITY.md`: public source URLs and exclusion policy
+- `REPRODUCIBILITY.md`: deterministic settings and validation notes
+- `requirements.txt`: pinned Python dependencies
+- `.gitignore`: excludes generated data and caches
+
+Excluded:
+
+- downloaded OSM/WorldPop cache files
+- generated GeoJSON, NumPy distance matrices, and run artifacts
+- generated figures
+- manuscript `.docx` files
+- local virtual environments
+- Python bytecode
+
