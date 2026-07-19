@@ -1,10 +1,4 @@
-# F2 Public-Data Rerun
 
-This repository contains the reproducible computation code for the public-data rerun used to revise the F2 manuscript after rejection.
-
-The rerun is intentionally bounded. It uses public spatial data for a Guangzhou main-urban study window and does not include the original manuscript's counterfactual or human-in-the-loop modules.
-
-## What This Reproduces
 
 - Builds a 4-km demand-cell grid for the Guangzhou study window.
 - Fetches OSM roads, public-facility candidates, and water features.
