@@ -5,6 +5,7 @@
 - Fetches 2020 population totals from the WorldPop API.
 - Builds a road-network distance matrix.
 - Compares Random-best, Greedy, p-median, plain NSGA-II, and GAT-guided NSGA-II.
+- Runs 30 paired random seeds for plain NSGA-II and GAT-guided NSGA-II from archived inputs.
 - Produces surrogate explanation tables and paper-facing figures.
 
 ## Data Sources
@@ -62,6 +63,14 @@ Then redraw the paper figures from the latest run:
 
 Figures are written to `figures/`.
 
+Run the repeated-seed and ablation experiment from archived local inputs:
+
+```powershell
+.\.venv\Scripts\python.exe src\run_repeated_ablation.py
+```
+
+This script expects a completed local run directory containing `demand_cells.geojson`, `candidate_sites.geojson`, and `distance_matrix_km.npy`. These generated inputs are excluded from the repository; see `docs/repeated_experiment_results.md` for the archived metric-level results.
+
 ## Reproducibility Notes
 
 - Main seed: `42`
@@ -79,5 +88,4 @@ External APIs can change over time. Exact byte-for-byte reproduction is not guar
 
 ## Expected Claim Boundary
 
-The public-data rerun does not support a clean claim that GAT-guided NSGA-II dominates plain NSGA-II. It shows a mixed effect: GAT-guided NSGA-II improves mean distance versus plain NSGA-II in the completed rerun, but loses on coverage and equity.
-
+The 30-seed public-data repeated experiment does not support a clean claim that GAT-guided NSGA-II dominates plain NSGA-II. It shows lower mean coverage for GAT-guided NSGA-II and no significant paired advantage on mean distance or weighted Gini.

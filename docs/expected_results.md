@@ -12,4 +12,4 @@ Expected metric-level results:
 | NSGA-II | 0.7432 | 4.6864 | 0.2259 |
 | GAT-NSGA-II | 0.7362 | 4.4985 | 0.2610 |
 
-The expected claim boundary is mixed rather than dominant performance: GAT-NSGA-II improves mean distance compared with plain NSGA-II in this run, but has lower coverage and higher inequality. External API responses can change over time, so byte-for-byte reproduction is not guaranteed without archived API caches.
+The single-run claim boundary is mixed rather than dominant performance. The later 30-seed repeated experiment is stricter: it does not support a robust GAT-guided advantage over plain NSGA-II. External API responses can change over time, so byte-for-byte reproduction is not guaranteed without archived API caches.
